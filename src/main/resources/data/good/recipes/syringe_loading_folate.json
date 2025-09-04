@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "good:syringe"
+    },
+    {
+      "item": "good:high_folate"
+    }
+  ],
+  "result": {
+    "item": "good:loaded_syringe_folate"
+  }
+}
